@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Tips and Contact | Wedding Budget Calculator</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Wedding Budget Calculator</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="budget.html">Set Budget</a></li>
+        <li><a href="expenses.html">Expenses</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="contact.html" class="active">Tips and Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Money Saving Tips</h2>
+      <ul>
+        <li>Fix the guest list first. Food is the biggest cost and depends on the number of guests.</li>
+        <li>Book the venue and caterer early to get better rates.</li>
+        <li>Keep at least 10% of the budget for unexpected expenses.</li>
+        <li>Compare prices from three or more vendors before paying any advance.</li>
+        <li>Avoid buying clothes and jewellery in peak wedding season.</li>
+        <li>Note every payment on the <a href="expenses.html">Expenses</a> page the same day.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact / Feedback</h2>
+      <form id="contactForm">
+        <p>
+          <label for="cName">Name:</label><br>
+          <input type="text" id="cName">
+        </p>
+        <p>
+          <label for="cEmail">Email:</label><br>
+          <input type="text" id="cEmail">
+        </p>
+        <p>
+          <label for="cPhone">Mobile number:</label><br>
+          <input type="text" id="cPhone" maxlength="10">
+        </p>
+        <p>
+          <label for="cMsg">Message:</label><br>
+          <textarea id="cMsg" rows="5" cols="40"></textarea>
+        </p>
+        <p id="contactMsg" class="message"></p>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Wedding Budget Calculator. Web Technology Lab project by Naman Verma (BTTC26O1091).</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

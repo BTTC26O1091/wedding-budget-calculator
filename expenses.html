@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Expenses | Wedding Budget Calculator</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Wedding Budget Calculator</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="budget.html">Set Budget</a></li>
+        <li><a href="expenses.html" class="active">Expenses</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="contact.html">Tips and Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Add Expense</h2>
+      <p id="noBudget" class="message"></p>
+
+      <form id="expenseForm">
+        <p>
+          <label for="expCategory">Category:</label><br>
+          <select id="expCategory"></select>
+        </p>
+        <p>
+          <label for="expDesc">What was it for?</label><br>
+          <input type="text" id="expDesc" placeholder="e.g. Hall advance payment">
+        </p>
+        <p>
+          <label for="expAmount">Amount (in ₹):</label><br>
+          <input type="number" id="expAmount" min="1" placeholder="e.g. 50000">
+        </p>
+        <p>
+          <label for="expDate">Date:</label><br>
+          <input type="date" id="expDate">
+        </p>
+        <p id="expMsg" class="message"></p>
+        <button type="submit">Add Expense</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Expense List</h2>
+      <table>
+        <thead>
+          <tr><th>No.</th><th>Date</th><th>Category</th><th>Description</th><th>Amount</th><th>Action</th></tr>
+        </thead>
+        <tbody id="expBody"></tbody>
+      </table>
+      <p id="emptyMsg">No expenses added yet.</p>
+
+      <table class="small">
+        <tr><th>Total budget</th><td id="eTotal">₹ 0</td></tr>
+        <tr><th>Total spent</th><td id="eSpent">₹ 0</td></tr>
+        <tr><th>Remaining</th><td id="eLeft">₹ 0</td></tr>
+      </table>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Wedding Budget Calculator. Web Technology Lab project by Naman Verma (BTTC26O1091).</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

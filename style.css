@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f6f1e4;
+  color: #222;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #7a1f3d;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #a8335a;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-top: 0;
+  color: #7a1f3d;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+}
+
+table.small {
+  max-width: 350px;
+}
+
+th,
+td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: left;
+}
+
+thead th,
+tfoot th {
+  background-color: #eadcc8;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  padding: 6px;
+  width: 100%;
+  max-width: 350px;
+  border: 1px solid #888;
+  font-size: 15px;
+}
+
+td input[type="number"] {
+  width: 90px;
+}
+
+button {
+  padding: 7px 16px;
+  font-size: 15px;
+  background-color: #7a1f3d;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+button:hover {
+  background-color: #a8335a;
+}
+
+.message {
+  font-weight: bold;
+}
+
+.error,
+.bad {
+  color: #b00020;
+}
+
+.success,
+.ok {
+  color: #1b7a1b;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  button {
+    display: none;
+  }
+}

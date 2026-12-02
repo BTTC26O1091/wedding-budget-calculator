@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Set Budget | Wedding Budget Calculator</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Wedding Budget Calculator</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="budget.html" class="active">Set Budget</a></li>
+        <li><a href="expenses.html">Expenses</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="contact.html">Tips and Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Set Budget</h2>
+      <p>Enter the total money you can spend and decide how much percent goes to each item. The total of all percentages must be 100.</p>
+
+      <form id="budgetForm">
+        <p>
+          <label for="totalBudget">Total wedding budget (in ₹):</label><br>
+          <input type="number" id="totalBudget" min="1" placeholder="e.g. 1000000">
+        </p>
+
+        <table>
+          <thead>
+            <tr><th>Item</th><th>Percent (%)</th><th>Amount</th></tr>
+          </thead>
+          <tbody id="allocBody"></tbody>
+          <tfoot>
+            <tr><th>Total</th><th id="percentSum">0 %</th><th id="amountSum">₹ 0</th></tr>
+          </tfoot>
+        </table>
+
+        <p id="budgetMsg" class="message"></p>
+
+        <button type="submit">Save Budget</button>
+        <button type="button" id="resetAlloc">Reset to default</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Wedding Budget Calculator. Web Technology Lab project by Naman Verma (BTTC26O1091).</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

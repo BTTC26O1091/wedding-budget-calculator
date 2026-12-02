@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wedding>
+  <title>Wedding Budget Calculator</title>
+  <categories>
+    <category id="1">
+      <name>Venue and Decoration</name>
+      <percent>25</percent>
+    </category>
+    <category id="2">
+      <name>Catering and Food</name>
+      <percent>30</percent>
+    </category>
+    <category id="3">
+      <name>Clothes and Jewellery</name>
+      <percent>15</percent>
+    </category>
+    <category id="4">
+      <name>Photography and Video</name>
+      <percent>7</percent>
+    </category>
+    <category id="5">
+      <name>Music and Entertainment</name>
+      <percent>5</percent>
+    </category>
+    <category id="6">
+      <name>Invitations and Gifts</name>
+      <percent>4</percent>
+    </category>
+    <category id="7">
+      <name>Transport and Stay</name>
+      <percent>4</percent>
+    </category>
+    <category id="8">
+      <name>Miscellaneous</name>
+      <percent>10</percent>
+    </category>
+  </categories>
+</wedding>

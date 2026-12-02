@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Summary | Wedding Budget Calculator</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Wedding Budget Calculator</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="budget.html">Set Budget</a></li>
+        <li><a href="expenses.html">Expenses</a></li>
+        <li><a href="summary.html" class="active">Summary</a></li>
+        <li><a href="contact.html">Tips and Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Budget Summary</h2>
+      <p id="sumNote" class="message"></p>
+
+      <table>
+        <thead>
+          <tr><th>Category</th><th>Allocated</th><th>Spent</th><th>Remaining</th><th>Status</th></tr>
+        </thead>
+        <tbody id="sumBody"></tbody>
+        <tfoot>
+          <tr><th>Total</th><th id="sAlloc">₹ 0</th><th id="sSpent">₹ 0</th><th id="sLeft">₹ 0</th><th id="sStatus"></th></tr>
+        </tfoot>
+      </table>
+
+      <p>
+        <button type="button" id="printBtn">Print Summary</button>
+        <button type="button" id="clearAll">Clear all data</button>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Wedding Budget Calculator. Web Technology Lab project by Naman Verma (BTTC26O1091).</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
